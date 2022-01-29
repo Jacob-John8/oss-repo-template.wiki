@@ -1,0 +1,3 @@
+I have no idea what I want to do for my project, but one thing that I've looked into a little bit is video upscaling. Two of open-source projects that I've seen on this are Anime4k(https://github.com/bloc97/Anime4K) and video2x(https://github.com/k4yt3x/video2x). Anime4K seems to be a collection of algorithms that can be implemented in multiple languages, so more of a toolkit of sorts. video2x seems to be an implementation of Anime4K and other similar projects into a python software.
+
+I'm not if this is what I want to get into, I know that there is AI upscaling but that seems a little bit out my knowledge area. In this area it seems like python is what I'd use if I did approach the subject. Starting with images would definitely be best, then long term, video after that.
