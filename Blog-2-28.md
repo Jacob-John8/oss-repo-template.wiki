@@ -1,0 +1,1 @@
+Attempting to download all the necessary packages and stuff required to work/run the software. I've been swamped this week so I've had little time to get a good look at the code. Followed the step-up instructions, but currently unable to get the project to compile. will get that sorted out in the following week.
