@@ -1,0 +1,1 @@
+Decided to work on the beam stress analyzer. Mostly got caught up to speed on the current state of the project. Got a higher level understand of how it works and download the repository.
