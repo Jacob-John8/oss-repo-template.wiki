@@ -1,0 +1,1 @@
+Planning to get the software up and running. Trying to figure out what the exact issue I was having is. Maybe need to rework setup guide. Going to pinpoint where code changes are needed and get a feel for the program flow.
