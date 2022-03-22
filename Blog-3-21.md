@@ -1,0 +1,1 @@
+Finally got the software up and running!! now the real work can begin, I need to test the simulation that was recently added to make sure it works as intended. Then the plan is to start working on the first simulation we planned to add. Currently behind schedule but installation was infinitely more of a hassle than it should have been.  
