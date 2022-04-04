@@ -1,0 +1,1 @@
+This past week was a lighter week. I reviewed and tested a pull request from Anothony. The PR from him was to merge some math libraries and convert some classes to use inheritance. My plan is to start working on adding the new simulation this week. I need to talk to Alex to get some details but after that it's off to the races.
