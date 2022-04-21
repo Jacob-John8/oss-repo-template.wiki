@@ -1,0 +1,1 @@
+The Cross Simulation has been complete. Now the only thing let that we really have time for is documentation. This project is missing a lot of documentation so that is going to be a pretty big task to focus on in the next week or so. Mostly onboarding stuff because as of right now, that information is non-existant
